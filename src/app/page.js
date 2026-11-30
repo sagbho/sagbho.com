@@ -126,6 +126,15 @@ export default function Home() {
   const projects = useMemo(
     () => [
       {
+        title: "Vision-Based Autonomous Driving Agent",
+        description:
+          "Two Assetto Corsa driving prototypes: a PyTorch model trained on my laps and a spline-following C# autopilot.",
+        link: "https://github.com/sagbho/vision-based-driver",
+        date: "2026",
+        image: "/vbd.png",
+        skills: ["Python", "PyTorch", "C++", "C#", ".NET", "Computer Vision"],
+      },
+      {
         title: "AI Invoice Processor",
         description:
           "An AI-driven solution to automate invoice processing, reducing manual effort and errors.",
